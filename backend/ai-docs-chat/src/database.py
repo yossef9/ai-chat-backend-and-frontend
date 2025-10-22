@@ -13,6 +13,7 @@ async def init_db():
     global mongo_db, mongodb_client
     if mongo_db is None:
         try:
+            print(MONGO_URI)
             mongodb_client =  AsyncIOMotorClient(
                 MONGO_URI,
                 tls=True,
